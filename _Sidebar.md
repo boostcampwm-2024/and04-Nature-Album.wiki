@@ -1,4 +1,26 @@
-### 운영 문서
+### 🎨 기획 및 디자인
+
+- [Figma 기획서 & 디자인](https://www.figma.com/design/PwgfLClUXf4nUu5ARMPGRB/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=13218-14173&t=miejKFYWDiYU1HGz-1)
+
+- [FigJam 자유로운 회의](https://www.figma.com/board/G9Rw38zQsetLlhQlcvrUEy/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=0-1&t=zJn9El7S1EWsIRjQ-1)
+
+---
+
+### ❤️ 그라운드 룰
+
+- [그라운드룰](Ground-rules)
+
+<br>
+
+- [Git 규칙](Git-Usage-Rules)
+
+<br>
+
+- [코딩 컨벤션](Development-convention)
+
+---
+
+### 📑 미팅 기록
 <details>
   <summary>회의록</summary>
 
@@ -7,12 +29,3 @@
 - [3일차](3일차)
 - [4일차](4일차)
 - [5일차](5일차)
-
-</details>
-
-- [그라운드룰](Ground-rules)
-
-### 개발 규칙
-- [Git 규칙](Git-Usage-Rules)
-- [코딩 컨벤션](Development-convention)
-- [개발 가이드](개발 가이드)
