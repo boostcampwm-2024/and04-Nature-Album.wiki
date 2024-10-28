@@ -1,10 +1,10 @@
 ### 운영 문서
-  <details>
-    <summary>회의록</summary>
+<details>
+  <summary>회의록</summary>
 
-    - [1일차](1일차)
+- [1일차](1일차)
 
-  </details>
+</details>
 
 - [그라운드룰](그라운드룰)
 ### 개발 규칙
