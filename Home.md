@@ -5,7 +5,7 @@
 
 | <img src="https://avatars.githubusercontent.com/u/113690378?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/87519273?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/95901395?v=4" width="140"> |  <img src="https://avatars.githubusercontent.com/u/113237390?v=4" width="140"> |<img src="https://avatars.githubusercontent.com/u/108558921?v=4" width="140"> |
 | :---------------------------------------------------------------------------: | :---------------------------------------------------------------------------: | :--------------------------------------------------------------------------: | :---------------------------------------------------------------------------: | :--------------------------------------------------------------------------: |
-|                     [정유진](https://github.com/yujin45)                      |                   [임형준](grand2181@gmail.com)                   |                    [노진환](xsest55@ajou.ac.kr)                     |                     [김도윤](rladlsxo1250@gmail.com)                     |                    [김정호](andykimjhjh@gmail.com)                    |
+|                     [정유진](https://github.com/yujin45)                      |                   [임형준](grand2181@gmail.com)                   |                    [김도윤](rladlsxo1250@gmail.com)                     |                     [노진환](xsest55@ajou.ac.kr)[김도윤](rladlsxo1250@gmail.com)                     |                    [김정호](andykimjhjh@gmail.com)                    |
 
 
 
