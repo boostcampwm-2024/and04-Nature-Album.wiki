@@ -30,7 +30,8 @@
 - [4일차](4일차)
 - [5일차](5일차)
 
-<br>
+</details>
 
 <details>
-  <summary>회고</summary>
+  <summary>회의록</summary>
+</details>
