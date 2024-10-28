@@ -6,8 +6,8 @@
 
 </details>
 
-- [그라운드룰](그라운드룰)
+- [그라운드룰](Ground-rules)
 ### 개발 규칙
-- [Git 규칙](Ground-rules)
-- [코딩 컨벤션](코딩 컨벤션)
+- [Git 규칙](Git Usage Rules)
+- [코딩 컨벤션](Development convention)
 - [개발 가이드](개발 가이드)
