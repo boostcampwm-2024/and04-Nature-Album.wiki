@@ -33,5 +33,5 @@
 </details>
 
 <details>
-  <summary>회의록</summary>
+  <summary>회고</summary>
 </details>
