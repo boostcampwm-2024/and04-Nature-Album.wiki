@@ -25,6 +25,8 @@
 
 - [Figma 기획서 & 디자인](https://www.figma.com/design/PwgfLClUXf4nUu5ARMPGRB/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=13218-14173&t=miejKFYWDiYU1HGz-1)
 
+- [FigJam 자유로운 회의](https://www.figma.com/board/G9Rw38zQsetLlhQlcvrUEy/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=0-1&t=zJn9El7S1EWsIRjQ-1)
+
 ## 📑 회의록/이슈/위키 연결
 
 - 회의록, 이슈 및 위키 링크를 통해 주요 내용 연결
