@@ -21,8 +21,9 @@
   <summary>데일리 스크럼</summary>
 
 - [2024-10-29 daily scrum](2024_10_29_daily_scrum)
-- [2024-10-29 daily scrum](2024_10_29_daily_scrum)
-- [2024-10-29 daily scrum](2024_10_29_daily_scrum)
+- [2024-10-30 daily scrum](2024_10_30_daily_scrum)
+- [2024-10-31 daily scrum](2024_10_31_daily_scrum)
+
 </details>
 
 <details>
