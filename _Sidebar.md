@@ -30,10 +30,10 @@
   <summary>회의록</summary>
 
 - [2024-10-28](2024_10_28)
-- [2024-10-29](2024_10_29)
-- [2024-10-30](2024_10_30)
-- [2024-10-31](2024_10_31)
-- [2024-11-01](2024_11_01)
+- [2024-10-29 meetingminute](2024_10_29_meeting_minute)
+- [2024-10-30 meetingminute](2024_10_30_meeting_minute)
+- [2024-10-31 meetingminute](2024_10_31_meeting_minute)
+- [2024-11-01 meetingminute](2024_11_01_meeting_minute)
 
 </details>
 
