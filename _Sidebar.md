@@ -18,6 +18,14 @@
 
 ### 📑 미팅 기록
 <details>
+  <summary>데일리 스크럼</summary>
+
+- [2024-10-29 daily scrum](2024_10_29_daily_scrum)
+- [2024-10-29 daily scrum](2024_10_29_daily_scrum)
+- [2024-10-29 daily scrum](2024_10_29_daily_scrum)
+</details>
+
+<details>
   <summary>회의록</summary>
 
 - [2024-10-28](2024_10_28)
