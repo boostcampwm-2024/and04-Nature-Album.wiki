@@ -10,11 +10,7 @@
 
 - [그라운드룰](Ground-rules)
 
-<br>
-
 - [Git 규칙](Git-Usage-Rules)
-
-<br>
 
 - [코딩 컨벤션](Development-convention)
 
