@@ -109,7 +109,7 @@ ui-composable-search-label
 
 # ❓라벨 선택 관련
 
-![Uploading image.png…]()
+![image](https://github.com/user-attachments/assets/bc5ba416-eb40-47ad-aab0-873995985b7f)
 
 - 백로그에 라벨 선택 완료 후 추가한다라고 되어 있음
 - 혼동을 방지하기 위해 백로그 수정
