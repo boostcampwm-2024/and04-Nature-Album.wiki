@@ -19,7 +19,8 @@ K020_노진환
 
 - 도감 저장 화면 UI  뼈대 구성
 
-![image](https://github.com/user-attachments/assets/1af8e539-dbdc-4d14-b1c5-602f567e6e27)
+![image](https://github.com/user-attachments/assets/24fce7f8-7a5e-427c-9ef9-a08a8634d2ca)
+
 
 K043_임형준
 
@@ -33,7 +34,7 @@ K046_정유진
 
 - 도감 UI  뼈대 구성 및 더미 데이터 넣기(Room 완성 되면 그곳에서 데이터 가져와야 함)
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/2bbb8f29-3284-4acd-ad09-b4f86946ac99/7eca948e-726b-4455-ab1b-84f642905938/image.png)
+![image](https://github.com/user-attachments/assets/4fd3a35e-2efd-4e87-af60-b9dc51ddfdb7)
 
 # 💡발생 트러블
 
