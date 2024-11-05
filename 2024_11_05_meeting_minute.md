@@ -106,3 +106,25 @@ ui-composable-search-label
 
 - Flow
 - Navigation
+
+# ❓라벨 선택 관련
+
+![Uploading image.png…]()
+
+- 백로그에 라벨 선택 완료 후 추가한다라고 되어 있음
+- 혼동을 방지하기 위해 백로그 수정
+- 라벨 선택하면 바로 사진 저장 화면에 적용되도록 함
+
+## 멘토님께 질문 드리기
+
+[[GPS, Camera 권한 요청 코드는 어디서 처리 위치  관련 질문](https://www.notion.so/GPS-Camera-54691654e7574838a5271727f311cf0d?pvs=21) ](https://elegant-girl-2f0.notion.site/GPS-Camera-54691654e7574838a5271727f311cf0d?pvs=4)
+
+- GPS 및 Camera 권한은 어디서 처리하는 것이 좋을지 결론이 나지 않았음
+- 아직 Compose에 대한 지식이 많지 않기도 했고, 결과가 나지 않아 멘토님께 질문을 남겨 피드백을 요청드렸음
+
+## GPS 및 카메라 권한 요청 처리 방식
+
+[[[GPS 및 Camera 권한 요청 처리 방식](https://www.notion.so/GPS-Camera-13504a26712d809fa6ccd77dcd13a8d7?pvs=21)](https://www.notion.so/GPS-Camera-13504a26712d809fa6ccd77dcd13a8d7?pvs=21) ](https://elegant-girl-2f0.notion.site/GPS-Camera-13504a26712d809fa6ccd77dcd13a8d7?pvs=4)
+
+- 멘토님께서 남겨주신 피드백을 바탕으로 정리하는 시간을 가졌음
+- 투표를 거쳤고, 결과적으로는 Composable 내에서 권한 처리하기로 결정
