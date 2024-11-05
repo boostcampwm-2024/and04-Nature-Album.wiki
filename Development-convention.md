@@ -1,3 +1,5 @@
+last update :  2024-11-05
+
 # ✅ string resource 관리 규칙
 
 - 빈 줄로 각 화면 영역에서 쓰이는 것 구분해주기
@@ -29,3 +31,23 @@
 - 아래의 링크에 명시된 대로 진행하기
 
 https://github.com/PRNDcompany/android-style-guide/blob/main/Resource.md
+
+# ✅ Room DB 네이밍 규칙
+
+- @Entity, @ColumnInfo를 모두 명시한다.
+- tableName과 column name은 snake 형식으로 작성한다.
+
+```kotlin
+
+@Entity(tableName = "label")
+data class Label(
+    @PrimaryKey(autoGenerate = true) @ColumnInfo(name = "id") val id: Int,
+    @ColumnInfo(name = "back_color") val backgroundColor: String,
+    @ColumnInfo(name = "name") val name: String
+)
+```
+
+# ✅ 고차함수 it 자동 완성 X
+
+- it 대신 변수명 지정해주기
+- 타입은 X
