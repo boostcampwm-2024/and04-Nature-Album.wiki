@@ -119,7 +119,9 @@ https://nuli.navercorp.com/community/article/1133175
 
 ### 결론
 
-- 안내는 추후 추가하고, 우선 기능 개발을 하기 위해 현재는 권한 허용되어 있으면 자동으로 켜지도록 해두기
+- ~~안내는 추후 추가하고, 우선 기능 개발을 하기 위해 현재는 권한 허용되어 있으면 자동으로 켜지도록 해두기~~
+- 공식문서에서 위치를 변경할 때 사용자한테 메세지를 띄우라고 한다. 그러므로 사용자에게 안내하는 방향으로 결정하였다.
+    - 출처 : https://developer.android.com/develop/sensors-and-location/location/change-location-settings?hl=ko
 
 # 5️⃣ 내일 오프라인 일정 확인
 
