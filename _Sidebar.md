@@ -28,10 +28,10 @@
 - [Navigation](Navigation)
 
 ### 독립적 트러블 슈팅 문서
-- [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel 컴포저블의 Material3 Shape 라운딩 문제)
-- [Room DB Impl annotation & Main Thread](Room DB Impl annotation & Main Thread)
-- [GPS 및 Camera 권한 요청 처리 방식](GPS 및 Camera 권한 요청 처리 방식)
-- [Hilt 도입 과정에서의 오류](Hilt 도입 과정에서의 오류)
+- [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
+- [Room DB Impl annotation & Main Thread](Room_DB_Impl_annotation_&_Main_Thread)
+- [GPS 및 Camera 권한 요청 처리 방식](GPS_및_Camera_권한_요청_처리_방식)
+- [Hilt 도입 과정에서의 오류](Hilt_도입_과정에서의_오류)
 
 </details>
 
