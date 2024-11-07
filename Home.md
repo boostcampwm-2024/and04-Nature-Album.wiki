@@ -30,6 +30,9 @@
 
 - [FigJam 자유로운 회의](https://www.figma.com/board/G9Rw38zQsetLlhQlcvrUEy/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=0-1&t=zJn9El7S1EWsIRjQ-1)
 
+## 📚 문서 
+
+- 사이드 바 참고
 
 ## 🚀 배포
 
