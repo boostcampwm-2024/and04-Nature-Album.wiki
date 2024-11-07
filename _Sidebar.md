@@ -20,9 +20,14 @@
 <details>
   <summary>데일리 스크럼</summary>
 
+1주차
+
 - [2024-10-29 daily scrum](2024_10_29_daily_scrum)
 - [2024-10-30 daily scrum](2024_10_30_daily_scrum)
 - [2024-10-31 daily scrum](2024_10_31_daily_scrum)
+
+2주차
+
 - [2024-11-04 daily scrum](2024-11-04_daily_scrum)
 - [2024-11-05 daily scrum](2024-11-05_daily_scrum)
 - [2024-11-06 daily scrum](2024-11-06_daily_scrum)
@@ -33,11 +38,15 @@
 <details>
   <summary>회의록</summary>
 
+1주차
+
 - [2024-10-28 meetingminute](2024_10_28_meeting_minute)
 - [2024-10-29 meetingminute](2024_10_29_meeting_minute)
 - [2024-10-30 meetingminute](2024_10_30_meeting_minute)
 - [2024-10-31 meetingminute](2024_10_31_meeting_minute)
-- [2024-11-01 meetingminute](2024_11_01_meeting_minute)
+
+2주차
+
 - [2024-11-04 meetingminute](2024_11_04_meeting_minute)
 - [2024-11-05 meetingminute](2024_11_05_meeting_minute)
 - [2024-11-06 meetingminute](2024_11_06_meeting_minute)
