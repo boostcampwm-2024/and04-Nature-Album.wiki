@@ -27,11 +27,15 @@
 </details>
 
 <details>
-  <summary>개발 자료</summary>
+  <summary>자료</summary>
 
+- [Camera API](Camera API)
+- [권한 요청](권한 요청)
+- [Firebase](Firebase)
+- [권한 요청](권한 요청)
+- [아키텍처](아키텍처)
 - []()
 - []()
-
 
 </details>
 
@@ -78,8 +82,8 @@
 <details>
   <summary>회고</summary>
 
-- [2024-11-01 weekly retrospective](2024-11-01 weekly retrospective)
-- [2024-11-08 weekly retrospective](2024-11-08 weekly retrospective)
+- [2024-11-01 weekly retrospective](2024-11-01_weekly_retrospective)
+- [2024-11-08 weekly retrospective](2024-11-08_weekly_retrospective)
 
 
 </details>
