@@ -1,5 +1,3 @@
-last update :  2024-11-05
-
 # ✅ string resource 관리 규칙
 
 - 빈 줄로 각 화면 영역에서 쓰이는 것 구분해주기
@@ -47,7 +45,51 @@ data class Label(
 )
 ```
 
-# ✅ 고차함수 it 자동 완성 X
+# ✅ commit 전 체크할 항목
 
-- it 대신 변수명 지정해주기
-- 타입은 X
+- 고차함수 it 대신 변수명 지정해주기 (타입은 X)
+- button 등의 아직 개발 전인 onClick에 TODO로 주석 써주기
+
+```kotlin
+Button(
+            onClick = {/*TODO*/},
+```
+
+- 파라미터 명시하기!
+
+```kotlin
+  RadioButton(
+      selected = selected,
+      {}, // <- onClick = { .. } 으로 수정하기!
+      modifier = modifier
+          .size(24.dp)
+  )
+```
+
+- enabledEgeToEdge 제거하기 (scaffold가 역할 대신)
+- commit 전 import 정리하기
+- commit 전 자동 정렬하기
+- 파일 끝 Enter 추가하기
+    - 아래와 같이 표시되면 안됨
+        
+        ![image](https://github.com/user-attachments/assets/9d084284-4312-450c-a7c6-afce2a15deab)
+
+# ✅ 접근성 관련
+
+- description 추가하기
+- role 추가하기
+
+# ✅ Preview 관련
+
+- 아래처럼 uiMode Configuration 생략하고 바로 쓰기
+
+```sql
+@Preview(showBackground = true, uiMode = UI_MODE_NIGHT_YES)
+@Preview(showBackground = true, uiMode = UI_MODE_NIGHT_NO)
+@Composable
+fun HomePreview() {
+    NatureAlbumTheme {
+        HomeScreen {}
+    }
+}
+```
