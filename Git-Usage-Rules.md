@@ -15,7 +15,7 @@
 타입 이름 | 내용
 -- | --
 Feat | 새로운 기능에 대한 커밋
-Design | xml파일 수정
+Design | xml파일 수정 및 UI 테마 관련 작업
 Bugs | 버그 발생
 Fix | 버그 수정에 대한 커밋
 Build | 빌드 관련 파일 수정 / 모듈 설치 또는 삭제에 대한 커밋
@@ -23,7 +23,7 @@ Chore | 그 외 자잘한 수정에 대한 커밋
 Ci | ci 관련 설정 수정에 대한 커밋
 Docs | 문서 수정에 대한 커밋
 Style | 코드 스타일 혹은 포맷 등에 관한 커밋
-Refactor | 코드 리팩토링에 대한 커밋
+Refactor | 코드 리팩토링에 대한 커밋, 패키지 이동
 Test | 테스트 코드 수정에 대한 커밋
 Perf | 성능 개선에 대한 커밋
 
@@ -81,11 +81,13 @@ Perf | 성능 개선에 대한 커밋
 &gt;
 &gt;
 Co-authored-by: Yujin Jeong &lt;yujin45@sookmyung.ac.kr&gt;
-Co-authored-by: 이름 &lt;깃헙메일주소&gt;
+Co-authored-by: 이름 &lt;grand2181@gmail.com&gt;
 Co-authored-by: 이름 &lt;깃헙메일주소&gt;
 Co-authored-by: 이름 &lt;깃헙메일주소&gt;
 Co-authored-by: 이름 &lt;깃헙메일주소&gt;&quot;
 </code></pre>
-<!-- notionvc: 8a29f2d6-7737-4398-b996-cea851a07d7b --><!--EndFragment-->
+<!-- notionvc: 9a8eb86e-feb2-4782-94d9-5c4a0400e864 --><!--EndFragment-->
 </body>
 </html>
+
+![image](https://github.com/user-attachments/assets/241dd4cc-e024-4265-a546-9901c24eb507)
