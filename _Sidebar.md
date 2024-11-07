@@ -12,7 +12,7 @@
 
 - [Git 규칙](Git-Usage-Rules)
 
-- [코딩 컨벤션](Development-convention)
+- [개발 컨벤션](Development-convention)
 
 ---
 ### 📚 문서 
