@@ -18,6 +18,14 @@
 ### 📚 문서 
 
 <details>
+  <summary>기술 선정 문서</summary>
+- [Camera 기술 선정](Camera_기술_선정)
+- [이미지 로딩 기술 선정](이미지_로딩_기술_선정)
+- [DI 관리 기술 선정](DI_관리_기술_선정)
+
+</details>
+
+<details>
   <summary>개발 문서</summary>
 
 ### 개발 진행 문서(트러블 슈팅 포함)
