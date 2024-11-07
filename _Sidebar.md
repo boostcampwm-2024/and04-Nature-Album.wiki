@@ -47,6 +47,11 @@
 
 <details>
   <summary>회고</summary>
+
+- [2024-11-01 weekly retrospective](2024-11-01 weekly retrospective)
+- [2024-11-08 weekly retrospective](2024-11-08 weekly retrospective)
+
+
 </details>
 
 <br>
