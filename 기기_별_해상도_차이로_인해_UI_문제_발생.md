@@ -14,17 +14,17 @@
 
 위 비율로 구현하고 임시 버튼을 사용했을 땐 아무런 문제가 발생하지 않았으나 벡터 이미지를 버튼 배경으로 사용한 후 비율을 유지하기 위해 `aspectRatio` 를 사용하고 나서 문제가 발생하기 시작했다.
 
-- `weight` 비율 (파란색 영역 : 빨간색 영역 = 1 : 2)
+- `weight` 비율 (파란색 영역 : 빨간색 영역 = 1 : 2) ↓↓↓↓↓
 
-<img src ="https://github.com/user-attachments/assets/9c8d1f2e-44b4-4e5e-b589-d117d2219e25" width = "70%">
-https://github.com/user-attachments/assets/13213432-0b5e-489c-825c-8c8e19798496
+<img src ="https://github.com/user-attachments/assets/13213432-0b5e-489c-825c-8c8e19798496" width = "70%">
 
+<br>
+<br>
 
-- 기존의 `weight` 를 유지한 채 `aspectRatio` 를 사용하고 난 후의 비율
+- 기존의 `weight` 를 유지한 채 `aspectRatio` 를 사용하고 난 후의 비율 ↓↓↓↓↓
 
+<img src ="https://github.com/user-attachments/assets/66e98225-af0a-4222-bc0a-2d2857501ecb" width = "70%">
 
-
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/2bbb8f29-3284-4acd-ad09-b4f86946ac99/68acdc38-606b-4517-a6a7-26897fb6c7b4/image.png)
 
 기존의 1 : 2 비율로 유지되던 파란색 영역과 빨간색 영역이 갑자기 바뀌어 버렸다.
 
@@ -62,7 +62,7 @@ https://github.com/user-attachments/assets/13213432-0b5e-489c-825c-8c8e19798496
 
 ## 문제 해결 진행
 
-![Screenshot 2024-11-12 at 2.47.04 PM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/2bbb8f29-3284-4acd-ad09-b4f86946ac99/725e6996-1475-4e90-883f-3f4173ba12e0/Screenshot_2024-11-12_at_2.47.04_PM.png)
+<img src ="https://github.com/user-attachments/assets/428cf205-1e6a-4dca-b4c7-e2c046368691" width = "25%">
 
 피그마 기존 디자인을 아기자기한 360x640 비율로 재 디자인한 후 각 각의 이미지 벡터 파일을 적용하니 제대로 보이게 되었다.
 
@@ -72,4 +72,4 @@ https://github.com/user-attachments/assets/13213432-0b5e-489c-825c-8c8e19798496
 
 여전히 해상도가 낮은 기기에서 아래 버튼 부분이 잘리긴 하지만 이전보다는 훨씬 나아졌다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/2bbb8f29-3284-4acd-ad09-b4f86946ac99/7f5a755b-a179-4c5f-b752-80e63c401def/image.png)
+<img src ="https://github.com/user-attachments/assets/b7e4862e-d214-4284-b050-f4a64c3cff84" width = "70%">
