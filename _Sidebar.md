@@ -37,7 +37,7 @@
 - [Album Screen 구현 관련 기록](Album_Screen_구현_관련_기록)
 - [Navigation](Navigation)
 - [HomeMapButton 커스텀 UI 구현](HomeMapButton_커스텀_UI_구현)
-- [Firebase google Login](Firebase_google_Login)
+- [Firebase Google Authentication](Firebase_Google_Authentication)
 
 
 ### 독립적 트러블 슈팅 문서
