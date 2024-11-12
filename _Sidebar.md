@@ -47,6 +47,7 @@
 - [SVG 파일을 이용한 커스텀 버튼 트러블 슈팅 과정](SVG_파일을_이용한_커스텀_버튼_트러블_슈팅_과정)
 - [SVG 및 VectorDrawable 파싱 및 Path 적용](SVG_및_VectorDrawable_파싱_및_Path_적용)
 - [기기 별 해상도 차이로 인해 UI 문제 발생](기기_별_해상도_차이로_인해_UI_문제_발생)
+- [SavePhoto 화면에서 Configuration Change시 상태가 사라지는 문제](SavePhoto_화면에서_Configuration_Change시_상태가_사라지는_문제)
 
 </details>
 
