@@ -37,14 +37,15 @@
 - [Album Screen 구현 관련 기록](Album_Screen_구현_관련_기록)
 - [Navigation](Navigation)
 - [HomeMapButton 커스텀 UI 구현](HomeMapButton_커스텀_UI_구현)
-- [SVG 파일을 이용한 커스텀 버튼 트러블 슈팅 과정](SVG_파일을_이용한_커스텀_버튼_트러블_슈팅_과정)
-- [SVG 및 VectorDrawable 파싱 및 Path 적용](SVG_및_VectorDrawable_파싱_및_Path_적용)
+
 
 ### 독립적 트러블 슈팅 문서
 - [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
 - [Room DB Impl annotation & Main Thread](Room_DB_Impl_annotation_&_Main_Thread)
 - [GPS 및 Camera 권한 요청 처리 방식](GPS_및_Camera_권한_요청_처리_방식)
 - [Hilt 도입 과정에서의 오류](Hilt_도입_과정에서의_오류)
+- [SVG 파일을 이용한 커스텀 버튼 트러블 슈팅 과정](SVG_파일을_이용한_커스텀_버튼_트러블_슈팅_과정)
+- [SVG 및 VectorDrawable 파싱 및 Path 적용](SVG_및_VectorDrawable_파싱_및_Path_적용)
 
 </details>
 
