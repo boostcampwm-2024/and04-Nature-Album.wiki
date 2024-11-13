@@ -38,6 +38,7 @@
 - [Navigation](Navigation)
 - [HomeMapButton 커스텀 UI 구현](HomeMapButton_커스텀_UI_구현)
 - [Firebase Google Authentication](Firebase_Google_Authentication)
+- [AuthenticationManager 리펙토링 과정](AuthenticationManager_리펙토링_과정)
 
 
 ### 독립적 트러블 슈팅 문서
