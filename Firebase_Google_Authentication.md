@@ -16,7 +16,7 @@ https://developer.android.com/identity/sign-in/credential-manager-siwg?hl=ko
 
 위 공식 문서에서는 deprecated된 `BeginSignInRequest` 대신 `Credential Manager` 를 사용하라고 한다.
 
-### Credential Manager는 무엇일까?
+### ❓ Credential Manager는 무엇일까?
 
 `Credential Manager` 에 대해서는 아래의 Google Developers에서 확인할 수 있었다.
 
