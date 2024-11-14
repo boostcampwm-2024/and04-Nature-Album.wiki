@@ -122,4 +122,5 @@ FireStore 관련 저장 : 도윤 (동기화는 못함)
         - AI, 친구 기능을 미루고 다른 것을 시도해도 좋을 것 같음
 
 
-[week3 멘토링 일지](https://www.notion.so/week3-10a9e8766deb4f53b726eb0842d8747e?pvs=21)](https://www.notion.so/week3-10a9e8766deb4f53b726eb0842d8747e?pvs=21)
+[📕 week3 멘토링 일지](https://www.notion.so/week3-10a9e8766deb4f53b726eb0842d8747e?pvs=21)
+
