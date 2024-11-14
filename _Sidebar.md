@@ -24,6 +24,8 @@
 - [이미지 로딩 기술 선정](이미지_로딩_기술_선정)
 - [DI 관리 기술 선정](DI_관리_기술_선정)
 - [location 기술선정](location_기술선정)
+- [Maps API 기술선정](Maps_API_기술선정)
+- [Naver Maps API 적용을 위한 MapFragment와 MapView 선택](Naver_Maps_API_적용을_위한_MapFragment와_MapView_선택)
 
 </details>
 
