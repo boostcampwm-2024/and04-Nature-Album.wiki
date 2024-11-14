@@ -63,16 +63,16 @@
 - [Android Context](Context)
 - [Firebase](Firebase)
 - [권한 요청](권한_요청)
-
-### Update 예정
-
 - [Compose의 부수 효과(Side Effects)](Compose의_부수_효과(Side_Effects))
 - [Composable UI vs Fragment의 차이점](Composable_UI_vs_Fragment의_차이점)
 - [Compose Navigation](Compose_Navigation)
-- [접근성](접근성)
 - [play-services-location](play-services-location)
-- [아키텍처](아키텍처)
 - [Room](Room)
+
+### Update 예정
+
+- [아키텍처](아키텍처)
+- [접근성](접근성)
 
 
 </details>
