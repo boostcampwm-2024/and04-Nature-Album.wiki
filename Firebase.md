@@ -24,6 +24,8 @@ Firebase는 NoSQL!
 <details>
   <summary>예시</summary>
 
+<img width="40%" alt="1" src="https://github.com/user-attachments/assets/b1c42d25-354b-43ee-b7d9-7e7791ba5767">
+
     ↓ (feat ChatGPT)
     
     ```
@@ -74,7 +76,7 @@ Firebase는 NoSQL!
     
 </details>
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/2bbb8f29-3284-4acd-ad09-b4f86946ac99/57277cbd-2118-4a11-afad-465bcc68ecec/image.png)
+<img width="977" alt="1" src="https://github.com/user-attachments/assets/2987838b-6ec4-411e-bc99-87294911df50">
 
 공식 문서에 자세하게 나와있다! 한번씩 읽어보면 좋을 것 같다.
 
@@ -82,7 +84,7 @@ FirebaseDatabase의 인스턴스를 가져와서 Collection, Document 이름으�
 
 ### 파이어베이스 로그인
 
-![스크린샷 2024-11-03 19-43-32.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/2bbb8f29-3284-4acd-ad09-b4f86946ac99/4c41df20-e9c4-4dbc-896b-251865bec274/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2024-11-03_19-43-32.png)
+![1](https://github.com/user-attachments/assets/cf62ffd9-9e32-41e3-a4bb-63934f30d483)
 
 파이어베이스 인증과 연동된 서비스 목록, 각 문서에 가이드 포함되어있음.
 
