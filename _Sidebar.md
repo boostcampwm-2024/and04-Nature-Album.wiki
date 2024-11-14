@@ -56,7 +56,7 @@
 - [기기 별 해상도 차이로 인해 UI 문제 발생](기기_별_해상도_차이로_인해_UI_문제_발생)
 - [SavePhoto 화면에서 Configuration Change시 상태가 사라지는 문제](SavePhoto_화면에서_Configuration_Change시_상태가_사라지는_문제)
 - [고정 id 부여 관련 <item> Resource compilation failed 해결](고정_id_부여_관련_<item>_Resource_compilation_failed_해결)
-
+- [저장화면→앨범화면 이동시 무한 내비게이션](저장화면→앨범화면_이동시_무한_내비게이션)
 ### 추후 업데이트
 - [MapView, Coil, Custom Icon, Overlay 등 관련 트러블 슈팅]
 
