@@ -96,6 +96,13 @@
 - [2024-11-06 daily scrum](2024-11-06_daily_scrum)
 - [2024-11-07 daily scrum](2024-11-07_daily_scrum)
 
+3주차
+
+- [2024-11-11 daily scrum](2024-11-11_daily_scrum)
+- [2024-11-12 daily scrum](2024-11-12_daily_scrum)
+- [2024-11-13 daily scrum](2024-11-13_daily_scrum)
+- [2024-11-14 daily scrum](2024-11-14_daily_scrum)
+
 </details>
 
 <details>
@@ -114,6 +121,13 @@
 - [2024-11-05 meetingminute](2024_11_05_meeting_minute)
 - [2024-11-06 meetingminute](2024_11_06_meeting_minute)
 - [2024-11-07 meetingminute](2024_11_07_meeting_minute)
+
+3주차
+
+- [2024-11-11 meetingminute](2024_11_11_meeting_minute)
+- [2024-11-12 meetingminute](2024_11_12_meeting_minute)
+- [2024-11-13 meetingminute](2024_11_13_meeting_minute)
+- [2024-11-14 meetingminute](2024_11_14_meeting_minute)
 
 </details>
 
