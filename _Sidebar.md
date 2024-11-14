@@ -26,7 +26,7 @@
 - [location 기술선정](location_기술선정)
 - [Maps API 기술선정](Maps_API_기술선정)
 
-- ▼ 문서 정리 중
+### Update 예정
 - [Naver Maps API 적용을 위한 MapFragment와 MapView 선택](Naver_Maps_API_적용을_위한_MapFragment와_MapView_선택)
 
 </details>
@@ -55,6 +55,10 @@
 - [SVG 및 VectorDrawable 파싱 및 Path 적용](SVG_및_VectorDrawable_파싱_및_Path_적용)
 - [기기 별 해상도 차이로 인해 UI 문제 발생](기기_별_해상도_차이로_인해_UI_문제_발생)
 - [SavePhoto 화면에서 Configuration Change시 상태가 사라지는 문제](SavePhoto_화면에서_Configuration_Change시_상태가_사라지는_문제)
+- [고정 id 부여 관련 <item> Resource compilation failed 해결](고정_id_부여_관련_<item>_Resource_compilation_failed_해결)
+
+### 추후 업데이트
+- [MapView, Coil, Custom Icon, Overlay 등 관련 트러블 슈팅]
 
 </details>
 
