@@ -58,6 +58,10 @@
 - [SavePhoto 화면에서 Configuration Change시 상태가 사라지는 문제](SavePhoto_화면에서_Configuration_Change시_상태가_사라지는_문제)
 - [고정 id 부여 관련 <item> Resource compilation failed 해결](고정_id_부여_관련_<item>_Resource_compilation_failed_해결)
 - [저장화면→앨범화면 이동시 무한 내비게이션](저장화면→앨범화면_이동시_무한_내비게이션)
+- [지도 버튼이 가로 영역만큼 늘어나지 않는 문제](지도_버튼이_가로_영역만큼_늘어나지_않는_문제)
+
+<br>
+
 ### 추후 업데이트
 - [MapView, Coil, Custom Icon, Overlay 등 관련 트러블 슈팅]
 
