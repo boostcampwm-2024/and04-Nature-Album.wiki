@@ -81,7 +81,7 @@
 - [Compose Navigation](Compose_Navigation)
 - [play-services-location](play-services-location)
 - [Room](Room)
-- [Jetpack Compose에서 MutableState 선언 방법과 by 키워드의 장점: 가독성뿐만 아니라 Preview에서도 유리하다](Jetpack_Compose에서_MutableState_선언_방법과_by_키워드의_장점:_가독성뿐만_아니라_Preview에서도_유리하다)
+- [Jetpack Compose에서 MutableState 선언 방법과 by 키워드의 장점: 가독성뿐만 아니라 Preview에서도 유리하다](Jetpack_Compose에서_MutableState_선언_방법과_by_키워드의_장점_가독성뿐만_아니라_Preview에서도_유리하다)
 
 ### Update 예정
 
