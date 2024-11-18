@@ -60,11 +60,12 @@
 - [저장화면→앨범화면 이동시 무한 내비게이션](저장화면→앨범화면_이동시_무한_내비게이션)
 - [지도 버튼이 가로 영역만큼 늘어나지 않는 문제](지도_버튼이_가로_영역만큼_늘어나지_않는_문제)
 - [SavePhotoScreen에서 무한 로딩 recomposition 및 오버레이 포커스/터치 처리 개선](SavePhotoScreen에서_무한_로딩_recomposition_및_오버레이_포커스/터치_처리_개선)
+- [MapView, Coil, Custom Icon, Overlay 등 관련 트러블 슈팅]
 
 <br>
 
 ### 추후 업데이트
-- [MapView, Coil, Custom Icon, Overlay 등 관련 트러블 슈팅]
+
 
 </details>
 
