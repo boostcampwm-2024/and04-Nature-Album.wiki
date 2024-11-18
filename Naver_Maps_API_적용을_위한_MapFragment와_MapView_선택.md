@@ -73,6 +73,8 @@ fun MapScreen(modifier: Modifier = Modifier) {
 
 ---
 
-## 💡 결론 및 진행 마무리
+## 💡 결론 및 마무리
 
-추후 문서 업데이트 예정
+- Naver Maps API를 Compose 프로젝트에 통합하기 위해, **초기에 `MapView`와 `MapFragment` 두 방식을 모두 실험**해 보았다. `MapFragment`는 `FragmentContainerView`로 래핑하여 Compose에서 호스팅하고 내부에서 ViewModel을 통해 동작을 확인했으나, 민주님 팀에서 이미 경험한 것처럼 **Compose와 Fragment의 생명주기 불일치로 인해 화면 전환 시 Fragment 중복 생성** 등 예상치 못한 문제가 발생할 가능성이 있었다.
+- 이에 비해 **`MapView`는 Compose의 `DisposableEffect`와 `LifecycleObserver`를 통해 MapScreen의 생명주기에 맞춰 직접 관리할 수 있어** Compose의 재구성과 생명주기 관리가 훨씬 용이했다. 이를 통해 `MapView`를 Composable처럼 다루며 **화면 전환 시 올바르게 초기화 및 종료되도록 관리**할 수 있었다. 따라서 우리 팀은 **생명주기 관리와 Compose와의 호환성이 우수한 `MapView`를 사용하는 것이 더 적합**하다고 결론 내렸다.
+- 이번 결정 과정에서 **다른 팀의 피드백과 생명주기 관리의 중요성을 고려한 경험은 프로젝트의 안정성을 높이는 데에 유익**했다. 앞으로도 Compose와 기존 View 시스템 간의 통합 방식에 대해 지속적으로 학습하고, 프로젝트의 최적화를 위한 기술적 도전을 이어갈 계획이다.
