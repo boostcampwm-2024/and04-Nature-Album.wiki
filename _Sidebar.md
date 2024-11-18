@@ -63,6 +63,7 @@
 - [SavePhotoScreen에서 무한 로딩 recomposition 및 오버레이 포커스/터치 처리 개선](SavePhotoScreen에서_무한_로딩_recomposition_및_오버레이_포커스/터치_처리_개선)
 - [Naver Maps MapView 사용 시 테마 호환성 문제 해결](Naver_Maps_MapView_사용_시_테마_호환성_문제_해결)
 - [Naver Maps와 Coil에서의 Marker 이미지 로딩 이슈 해결](Naver_Maps와_Coil에서의_Marker_이미지_로딩_이슈_해결)
+- [by remember의 리컴포지션](by_remember의_리컴포지션)
 
 
 <br>
