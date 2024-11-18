@@ -59,6 +59,7 @@
 - [고정 id 부여 관련 <item> Resource compilation failed 해결](고정_id_부여_관련_<item>_Resource_compilation_failed_해결)
 - [저장화면→앨범화면 이동시 무한 내비게이션](저장화면→앨범화면_이동시_무한_내비게이션)
 - [지도 버튼이 가로 영역만큼 늘어나지 않는 문제](지도_버튼이_가로_영역만큼_늘어나지_않는_문제)
+- [SavePhotoScreen에서 무한 로딩 recomposition 및 오버레이 포커스/터치 처리 개선](SavePhotoScreen에서_무한_로딩_recomposition_및_오버레이_포커스/터치_처리_개선)
 
 <br>
 
@@ -81,7 +82,7 @@
 - [Compose Navigation](Compose_Navigation)
 - [play-services-location](play-services-location)
 - [Room](Room)
-- [Jetpack Compose에서 MutableState 선언 방법과 by 키워드의 장점: 가독성뿐만 아니라 Preview에서도 유리하다](Jetpack_Compose에서_MutableState_선언_방법과_by_키워드의_장점_가독성뿐만_아니라_Preview에서도_유리하다)
+
 
 ### Update 예정
 
