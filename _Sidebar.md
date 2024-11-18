@@ -45,6 +45,7 @@
 - [AuthenticationManager 리펙토링 과정](AuthenticationManager_리펙토링_과정)
 - [마이페이지 구현하기!](마이페이지_구현하기)
 - [앨범 저장 UI에 배경 추가하기](앨범_저장_UI에_배경_추가하기)
+- [Preview 심폐소생술](Preview_심폐소생술)
 
 
 ### 독립적 트러블 슈팅 문서
