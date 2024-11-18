@@ -32,6 +32,10 @@ https://github.com/boostcampwm-2024/and04-Nature-Album/pull/128/files
 ### 문제 요약
 
 1. **무한 로딩 문제**
+
+https://github.com/user-attachments/assets/03a8ba48-32ad-4791-98e8-d150ae3cc35f
+
+
     - `SavePhotoScreen`에서 `viewModel.setPhotoLoadingUiSate(UiState.Idle)`가 컴포저블 재구성 시마다 호출되어 `_photoLoadingUiState`가 항상 `Idle` 상태로 유지됨.
     - `collectAsStateWithLifecycle()`가 상태 변화를 감지하여 로딩 컴포넌트가 계속 재구성되면서 무한 로딩 발생.
 2. **오버레이 포커스 문제**
@@ -57,6 +61,9 @@ https://github.com/boostcampwm-2024/and04-Nature-Album/pull/128/files
 
 ## 1-2. 문제 해결
 
+[무한로딩 해결.webm](https://github.com/user-attachments/assets/52e95b9b-f833-40fd-8ba0-ca822b96cd74)
+
+
 ### 1. 단일 상태 관리로 변경 (`photoSaveState`만 사용)
 
 - **`photoSaveState` 하나로 로딩 및 저장 완료 상태를 모두 관리**하여 불필요한 상태 중복을 제거.
@@ -68,6 +75,8 @@ https://github.com/boostcampwm-2024/and04-Nature-Album/pull/128/files
 - 상태 관리를 ViewModel에서 수행하여 불필요한 재구성을 방지함.
 
 # 2. 오버레이 포커스 및 터치 이벤트 처리
+
+[문제 상황2.webm](https://github.com/user-attachments/assets/cddbac3a-89d5-4fd4-b434-cbd39cdc1609)
 
 ## 2-1. 문제 원인
 
@@ -118,6 +127,9 @@ LaunchedEffect(Unit) {
 
 - `Unit`은 변경되지 않는 키 값으로 설정되어 있어, 이 `LaunchedEffect` 블록이 **최초 컴포지션 시에만 한 번 실행**되도록 보장
 - 이 `LaunchedEffect` 블록은 `focusRequester`가 `Box`에 포커스를 요청하도록 하여, 로딩 화면이 활성화되면 `Box`가 포커스를 우선적으로 가지게 하는 용도
+
+[해결.webm](https://github.com/user-attachments/assets/6be64212-c550-4dc1-9412-35fd82b2a5ea)
+
 
 ---
 
