@@ -38,6 +38,7 @@
 - [외부에서 접근할 수 없는 앱 내부 공간에 사진 저장하기](외부에서_접근할_수_없는_앱_내부_공간에_사진_저장하기)
 - [권한 확인 및 GPS 상태 검사 로직 위치 변경](권한_확인_및_GPS_상태_검사_로직_위치_변경)
 - [Room DB 제작](Room_DB_제작)
+- [Firebase NoSQL 데이터 구조](Firebase_NoSql_데이터 구조)
 - [Album Screen 구현 관련 기록](Album_Screen_구현_관련_기록)
 - [Navigation](Navigation)
 - [HomeMapButton 커스텀 UI 구현](HomeMapButton_커스텀_UI_구현)
