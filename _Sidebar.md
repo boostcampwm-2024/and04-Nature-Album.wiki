@@ -48,7 +48,7 @@
 - [Preview 심폐소생술](Preview_심폐소생술)
 - [Recomposition 최적화 하기!](Recomposition_최적화_하기!)
 - [이미지 리사이징 최적화](이미지_리사이징)
-- [Firebase NoSQL 구조](Firebase_NoSQL_데이터 구조)
+- [Firebase NoSQL 구조](Firebase_NoSQL_데이터_구조)
 
 
 ### 독립적 트러블 슈팅 문서
