@@ -50,7 +50,7 @@
 - [이미지 리사이징 최적화](이미지_리사이징)
 - [Firebase NoSQL 구조](Firebase_NoSQL_데이터_구조)
 - [네이버 지도 클러스터링 마커](네이버_지도_클러스터링_마커)
-
+- [Firebase Repository 명세서](Firebase_Repository_명세서)
 
 ### 독립적 트러블 슈팅 문서
 - [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
