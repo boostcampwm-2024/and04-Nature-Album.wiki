@@ -51,6 +51,7 @@
 - [Firebase NoSQL 구조](Firebase_NoSQL_데이터_구조)
 - [네이버 지도 클러스터링 마커](네이버_지도_클러스터링_마커)
 - [Firebase Repository 명세서](Firebase_Repository_명세서)
+- [Firebase 친구 기능 (1)](Firebase_친구_기능_(1))
 
 ### 독립적 트러블 슈팅 문서
 - [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
@@ -69,7 +70,7 @@
 - [Naver Maps와 Coil에서의 Marker 이미지 로딩 이슈 해결](Naver_Maps와_Coil에서의_Marker_이미지_로딩_이슈_해결)
 - [by remember의 리컴포지션](by_remember의_리컴포지션)
 - [UIState의 필요성](UIState의_필요성)
-
+- [로그인 버튼 누르면 실패 에러 해결](로그인_버튼_누르면_실패_에러_해결)
 
 <br>
 
@@ -93,6 +94,7 @@
 - [play-services-location](play-services-location)
 - [Room](Room)
 - [Naver Maps Study](Naver_Maps_Study)
+- [Firestore(NoSQL) 구조 이해하기](Firestore(NoSQL)_구조_이해하기)
 
 
 ### Update 예정
