@@ -1,5 +1,7 @@
 # 💥 마이페이지 ViewModel을 통한 UI 상태 관리
 
+![image](https://github.com/user-attachments/assets/39bd1e88-5a99-40f9-a9ec-ebe2a1ebc155)
+
 ## 문제 발견 계기
 
 Firestore에 사용자 정보를 저장하는 로직을 추가한 후, **다른 계정으로 로그인했을 때 Firestore에 새로운 사용자 정보는 성공적으로 기록되었지만**, 화면에 표시된 사용자 이메일 및 프로필 사진이 갱신되지 않는 것을 확인하였다.
