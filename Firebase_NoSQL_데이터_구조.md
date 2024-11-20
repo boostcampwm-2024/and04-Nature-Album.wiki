@@ -101,3 +101,49 @@ Collection - Album
 ![image](https://github.com/user-attachments/assets/b9269465-458b-4e58-8e79-9346b7c5b20f)
 
 다음과 같이 바꿔주면 Room DB 또한 변경이 필요하다.
+
+# 2024.11.14 변동 사항
+
+- 친구 기능이 도입됨에 따라 다음과 같이 업데이트 되었다.
+
+```arduino
+Firestore
+├── USERS (Collection)
+│   ├── {uid} (Document)
+│   │   ├── displayName: String
+│   │   ├── email: String
+│   │   ├── photoUrl: String
+│   │   ├── FRIENDS (Sub-collection)
+│   │   │   ├── {friendUid} (Document)
+│   │   │   │   ├── user: FirestoreUser (Embedded object)
+│   │   │   │   │   ├── uid: String
+│   │   │   │   │   ├── displayName: String
+│   │   │   │   │   ├── email: String
+│   │   │   │   │   ├── photoUrl: String
+│   │   │   │   ├── addedAt: String (Timestamp)
+│   │   │
+│   │   ├── FRIEND_REQUESTS (Sub-collection)
+│   │   │   ├── {requestUid} (Document)
+│   │   │   │   ├── user: FirestoreUser (Embedded object)
+│   │   │   │   │   ├── uid: String
+│   │   │   │   │   ├── displayName: String
+│   │   │   │   │   ├── email: String
+│   │   │   │   │   ├── photoUrl: String
+│   │   │   │   ├── requestedAt: String (Timestamp)
+│   │   │   │   ├── status: String ("sent" or "received")
+│   │   │
+│   │   ├── LABEL (Sub-collection)
+│   │   │   ├── {labelName} (Document)
+│   │   │   │   ├── backgroundColor: String
+│   │   │   │   ├── thumbnailUri: String
+│   │   │
+│   │   ├── PHOTOS (Sub-collection)
+│   │   │   ├── {photoId} (Document)
+│   │   │   │   ├── uri: String
+│   │   │   │   ├── label: String
+│   │   │   │   ├── latitude: Double
+│   │   │   │   ├── longitude: Double
+│   │   │   │   ├── description: String
+│   │   │   │   ├── datetime: String (ISO-8601)
+
+```
