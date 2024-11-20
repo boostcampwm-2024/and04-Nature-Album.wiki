@@ -1,6 +1,7 @@
 # 💥 마이페이지 ViewModel을 통한 UI 상태 관리
 
-![image](https://github.com/user-attachments/assets/39bd1e88-5a99-40f9-a9ec-ebe2a1ebc155)
+<img src="https://github.com/user-attachments/assets/39bd1e88-5a99-40f9-a9ec-ebe2a1ebc155" width="300" />
+
 
 ## 문제 발견 계기
 
