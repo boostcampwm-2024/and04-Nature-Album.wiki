@@ -23,7 +23,7 @@ K020_노진환
     - 도감 → home → 카메라를 시도했으나 도감으로 가버리는 오류 발견
     - 사진 저장 화면에서 사진 크기에 따라 라운딩 적용 안되는 오류
 
-![image](https://github.com/user-attachments/assets/ac5d42f9-9e10-4e71-a275-1e6585d05144)
+<img src="https://github.com/user-attachments/assets/ac5d42f9-9e10-4e71-a275-1e6585d05144" width="20%">
 
 
 K043_임형준
