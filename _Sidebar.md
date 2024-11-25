@@ -56,7 +56,7 @@
 - [HeatMap UI](HeatMap_UI)
 - [AI을 통한 라벨링](AI을_통한_라벨링)
 - [Firestore에서 검색 쿼리 만들기](Firestore에서_검색_쿼리_만들기)
-
+- [Firebase 친구 기능 (2) - 친구 검색](Firebase_친구_기능_(2)_-_친구_검색)
 
 ### 독립적 트러블 슈팅 문서
 - [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
