@@ -54,6 +54,7 @@
 - [Firebase 친구 기능 (1)](Firebase_친구_기능_(1))
 - [Partial Anchored Bottom Sheet](Partial_Anchored_Bottom_Sheet)
 - [HeatMap UI](HeatMap_UI)
+- [AI을 통한 라벨링](AI을_통한_라벨링)
 
 ### 독립적 트러블 슈팅 문서
 - [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
