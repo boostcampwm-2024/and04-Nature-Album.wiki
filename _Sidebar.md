@@ -26,7 +26,7 @@
 - [location 기술선정](location_기술선정)
 - [Maps API 기술선정](Maps_API_기술선정)
 - [Naver Maps API 적용을 위한 MapFragment와 MapView 선택](Naver_Maps_API_적용을_위한_MapFragment와_MapView_선택)
-
+- [Bottom sheet 선택](Bottom_sheet_선택)
 
 
 </details>
