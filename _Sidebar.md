@@ -55,6 +55,8 @@
 - [Partial Anchored Bottom Sheet](Partial_Anchored_Bottom_Sheet)
 - [HeatMap UI](HeatMap_UI)
 - [AI을 통한 라벨링](AI을_통한_라벨링)
+- [Firestore에서 검색 쿼리 만들기](Firestore에서_검색_쿼리_만들기)
+
 
 ### 독립적 트러블 슈팅 문서
 - [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
@@ -100,7 +102,7 @@
 - [Room](Room)
 - [Naver Maps Study](Naver_Maps_Study)
 - [Firestore(NoSQL) 구조 이해하기](Firestore(NoSQL)_구조_이해하기)
-
+- [사용자 입력에 따른 서버 요청 최적화 전략](사용자_입력에_따른_서버_요청_최적화_전략)
 
 ### Update 예정
 
