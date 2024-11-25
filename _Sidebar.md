@@ -52,6 +52,8 @@
 - [네이버 지도 클러스터링 마커](네이버_지도_클러스터링_마커)
 - [Firebase Repository 명세서](Firebase_Repository_명세서)
 - [Firebase 친구 기능 (1)](Firebase_친구_기능_(1))
+- [Partial Anchored Bottom Sheet](Partial_Anchored_Bottom_Sheet)
+- [HeatMap UI](HeatMap_UI)
 
 ### 독립적 트러블 슈팅 문서
 - [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
