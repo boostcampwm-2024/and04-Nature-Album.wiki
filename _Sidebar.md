@@ -58,6 +58,8 @@
 - [Firestore에서 검색 쿼리 만들기](Firestore에서_검색_쿼리_만들기)
 - [Firebase 친구 기능 (2) - 친구 검색](Firebase_친구_기능_(2)_-_친구_검색)
 - [WorkManager 사용하여 동기화 작업하기](WorkManager_사용하여_동기화_작업하기)
+- [FCM 알림 구현 관련 시도](FCM_알림_구현_관련_시도)
+- [Firebase 친구 기능 (3) - 친구 요청 FCM](Firebase_친구_기능_(3)_-_친구_요청_FCM)
 
 ### 독립적 트러블 슈팅 문서
 - [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
@@ -80,6 +82,7 @@
 - [코루틴 스코프와 suspend 함수 호출 문제](코루틴_스코프와_suspend_함수_호출_문제)
 - [마이페이지 ViewModel을 통한 UI 상태 관리](마이페이지_ViewModel을_통한_UI_상태_관리)
 - [WorkManager 테스트 중 발생한 문제](앱_종료_상황에서_WorkManager_테스트하는데_동작을_하지_않는다)
+- [Cloud Functions 배포 안됨 문제 해결](Cloud_Functions_배포_안됨_문제_해결)
 
 <br>
 
