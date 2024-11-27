@@ -1,4 +1,4 @@
-# 💥 친구 검색 실시간 UI STATUS 반영 문제
+# 💥 친구 검색 실시간 UI STATUS 반영 문제 해결
 
 [관련 PR: 친구 기능 탭 내용 UI 실시간 업데이트 및 배지 표시 기능 추가 #177](https://github.com/boostcampwm-2024/and04-Nature-Album/pull/177)
 
