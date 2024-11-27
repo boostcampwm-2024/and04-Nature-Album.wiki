@@ -201,6 +201,8 @@ fun RequestedItem(
 
 ### **결론**
 
+![image](https://github.com/user-attachments/assets/bbe02ae7-fa00-4da1-b2c5-b72250c8dac0)
+
 - STATUS 변경 사항을 실시간으로 반영하려는 복잡한 로직 대신, UI에서 버튼 상태를 변경하여 사용자가 "요청 보냄" 상태를 명확히 알 수 있도록 처리하였다. STATUS가 최신 상태로 업데이트되는 것은 화면을 새로고침하거나 다른 화면으로 이동 후 돌아올 때 이루어진다.
 - 검색 결과를 `List`에서 `Map`으로 전환하여 성능 문제를 해결하였다. ViewModel과 Firestore에서 `Map`을 일관되게 사용하여 Key 기반 데이터 접근이 가능해졌고, UI 상태 업데이트 시 불필요한 리스트 순회를 제거하였다.
 - Compose UI에서 `NORMAL` 상태일 때만 버튼을 활성화하도록 처리하여 STATUS 변경 후 발생할 수 있는 중복 동작을 방지하였다.
