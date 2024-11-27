@@ -85,7 +85,7 @@
 - [마이페이지 ViewModel을 통한 UI 상태 관리](마이페이지_ViewModel을_통한_UI_상태_관리)
 - [WorkManager 테스트 중 발생한 문제](앱_종료_상황에서_WorkManager_테스트하는데_동작을_하지_않는다)
 - [Cloud Functions 배포 안됨 문제 해결](Cloud_Functions_배포_안됨_문제_해결)
-- [친구 검색 실시간 UI STATUS 반영 문제](친구_검색_실시간_UI_STATUS_반영_문제)
+- [친구 검색 실시간 UI STATUS 반영 문제 해결](친구_검색_실시간_UI_STATUS_반영_문제_해결)
 
 <br>
 
