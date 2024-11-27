@@ -60,6 +60,7 @@
 - [WorkManager 사용하여 동기화 작업하기](WorkManager_사용하여_동기화_작업하기)
 - [FCM 알림 구현 관련 시도](FCM_알림_구현_관련_시도)
 - [Firebase 친구 기능 (3) - 친구 요청 FCM](Firebase_친구_기능_(3)_-_친구_요청_FCM)
+- [Gemini 로직 수정 과정](Gemini_로직_수정_과정)
 
 ### 독립적 트러블 슈팅 문서
 - [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
