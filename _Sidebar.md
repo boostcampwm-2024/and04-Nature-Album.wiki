@@ -62,6 +62,9 @@
 - [Firebase 친구 기능 (3) - 친구 요청 FCM](Firebase_친구_기능_(3)_-_친구_요청_FCM)
 - [Gemini 로직 수정 과정](Gemini_로직_수정_과정)
 - [Firebase 친구 기능 (4) - 실시간 업데이트 UI 개선](Firebase_친구_기능_(4)_-_실시간_업데이트_UI_개선)
+- [네트워크 상태에 따라 MyPage UI 변경 작업](네트워크_상태에_따라_MyPage_UI_변경_작업)
+
+
 
 ### 독립적 트러블 슈팅 문서
 - [CustomLabel 컴포저블의 Material3 Shape 라운딩 문제](CustomLabel_컴포저블의_Material3_Shape_라운딩_문제)
@@ -86,6 +89,7 @@
 - [WorkManager 테스트 중 발생한 문제](앱_종료_상황에서_WorkManager_테스트하는데_동작을_하지_않는다)
 - [Cloud Functions 배포 안됨 문제 해결](Cloud_Functions_배포_안됨_문제_해결)
 - [친구 검색 실시간 UI STATUS 반영 문제 해결](친구_검색_실시간_UI_STATUS_반영_문제_해결)
+- [네트워크 상태 변경 문제 해결](네트워크_상태_변경_문제_해결)
 
 <br>
 
