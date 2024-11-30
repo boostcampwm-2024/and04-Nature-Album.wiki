@@ -197,6 +197,13 @@
 - [2024-11-20 meetingminute](2024_11_20_meeting_minute)
 - [2024-11-21 meetingminute](2024_11_21_meeting_minute)
 
+5주차
+
+- [2024-11-25 meetingminute](2024_11_25_meeting_minute)
+- [2024-11-26 meetingminute](2024_11_26_meeting_minute)
+- [2024-11-27 meetingminute](2024_11_27_meeting_minute)
+- [2024-11-28 meetingminute](2024_11_28_meeting_minute)
+
 </details>
 
 
