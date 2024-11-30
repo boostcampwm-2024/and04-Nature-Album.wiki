@@ -34,7 +34,7 @@ K046_정유진
 - 실시간 형식이 아니기에 실시간 연결 뭐시기 (잘 몰라요)
 - 마이페이지 나갔다오면 로그인 풀리는 버그
 - 뱃지가 정적으로 고정되어있는 버그
-- [마스터 클래스](https://www.notion.so/4f2501d3663d41e683d136e3cf85dae5?pvs=21)](https://www.notion.so/4f2501d3663d41e683d136e3cf85dae5?pvs=21))
+- [마스터 클래스](https://www.notion.so/4f2501d3663d41e683d136e3cf85dae5?pvs=21)
     - REST API
     - AI 활용은 어떻게 할 것인가
     - 모듈 분리
