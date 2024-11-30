@@ -157,6 +157,13 @@
 - [2024-11-20 daily scrum](2024-11-20_daily_scrum)
 - [2024-11-21 daily scrum](2024-11-21_daily_scrum)
 
+5주차
+
+- [2024-11-25 daily scrum](2024-11-25_daily_scrum)
+- [2024-11-26 daily scrum](2024-11-26_daily_scrum)
+- [2024-11-27 daily scrum](2024-11-27_daily_scrum)
+- [2024-11-28 daily scrum](2024-11-28_daily_scrum)
+
 </details>
 
 <details>
