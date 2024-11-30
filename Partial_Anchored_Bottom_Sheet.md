@@ -27,19 +27,19 @@ fun Foo() {
     var offsetY by remember { mutableStateOf(0f) }
     
     Box(
-		    modifier = Modifier
-				    .offset { IntOffset(0, offsetY.roundToInt()) }
-				    .draggable(
-                orientation = Orientation.Vertical,
-                state = rememberDraggableState { delta ->
-                    offsetY = (offsetY + delta)
-                },
-            )
+	modifier = Modifier
+	    .offset { IntOffset(0, offsetY.roundToInt()) }
+	    .draggable(
+       	        orientation = Orientation.Vertical,
+               	state = rememberDraggableState { delta ->
+			offsetY = (offsetY + delta)
+               	},
+       )
 ```
 
 실제 컴포저블의 이동은 시작 위치로부터의 offset(픽셀)을 remember로 관리하고 delta만큼 변화시키며 modifier에 offset을 적용하는식으로 동작한다.
 
-이때 offset과 delta는 실제 기기의 픽셀값이므로 다른 단위를 픽셀로 전환할때는 density 블럭안에서 처리해 줘야 한다. (modifier의 offset이 density를 수신객체로 사용한다.)
+이때 offset과 delta는 실제 기기의 픽셀값이므로 다른 단위를 픽셀로 전환할때는 density 블럭안에서 처리해 줘야 한다. (modifier의 offset이 density 블럭을 사용한다.)
 
 ## 2. Draggable Bottom Sheet
 
