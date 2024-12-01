@@ -1,5 +1,8 @@
-부스트캠프 웹・모바일 9기 멤버십 Android : And04_project wiki
-![image](https://github.com/user-attachments/assets/a3013c19-f3d7-4f84-a92b-12e5b6cfb406)
+<div align="right">
+부스트캠프 웹・모바일 9기 멤버십 Android : And04_project
+</div>
+
+<img src="https://github.com/user-attachments/assets/a3013c19-f3d7-4f84-a92b-12e5b6cfb406" alt="Nature Album Wiki Home 배너 이미지" width="100%">
 
 
 # 🍀 Nature Album 🍀
