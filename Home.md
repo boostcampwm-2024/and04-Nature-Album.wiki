@@ -1,40 +1,138 @@
-# And04_project wiki
+
+부스트캠프 웹・모바일 9기 멤버십 Android : And04_project wiki
+
+# 🍀 Nature Album 🍀
+
+주변의 생물을 촬영하고 식별하여 나만의 생물 도감을 만들고, 생물 지도를 친구들과 공유할 수 있는 서비스
+
+## ⭐ 프로젝트 소개
+
+- 주변 생물을 촬영해 도감에 등록할 수 있습니다.
+- 생물 도감 뿐만아니라 생물 지도에도 등록됩니다.
+- 비회원으로 네트워크 없이 어디서든 생물을 촬영해 나만의 생물 도감을 만들어보세요~!
+- 추가로 로그인을 하면 친구들의 생물 지도를 함께 볼 수 있답니다 😉 함께 즐겨보시는 것도 추천드립니다.
+
+## 🧑‍🤝‍🧑 전국구 팀 구성
 
 
-## 🧑‍🤝‍🧑 팀 구성
-
-| <img src="https://avatars.githubusercontent.com/u/113690378?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/87519273?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/95901395?v=4" width="140"> |  <img src="https://avatars.githubusercontent.com/u/113237390?v=4" width="140"> |<img src="https://avatars.githubusercontent.com/u/108558921?v=4" width="140"> |
+| <img src="https://avatars.githubusercontent.com/u/113690378?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/87519273?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/95901395?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/113237390?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/108558921?v=4" width="140"> |
 | :--: | :--: | :--: | :--: | :--: |
-|[정유진](https://github.com/yujin45)|[임형준](grand2181@gmail.com)|[김도윤](rladlsxo1250@gmail.com)|                     [노진환](xsest55@ajou.ac.kr)|[김정호](andykimjhjh@gmail.com)|
+| [정유진](https://github.com/yujin45) | [임형준](https://github.com/lh99j) | [김도윤](https://github.com/kimdoyun98) | [노진환](https://github.com/Jinhwan99) | [김정호](https://github.com/kim4152) |
 
-## 💗 And04 팀 노션
-- 📑 회의록 및 일정 관리 등 모든 것을 진행합니다. 
-- 문서 작성 후 wiki에도 업로드 합니다. 
-- [And04 노션](https://elegant-girl-2f0.notion.site/And04-Notion-Home-12704a26712d800d90e5fcde1ff7784e?pvs=4)
+## 💗 우리들의 협업 방식
 
-## ❤️ 그라운드 룰
+- [💗 팀 노션](https://elegant-girl-2f0.notion.site/And04-Notion-Home-12704a26712d800d90e5fcde1ff7784e?pvs=4) 에서 📑 회의록 및 🗓️ 일정 관리 등 모든 것을 진행합니다.
+- [🎨 Figma](https://www.figma.com/design/PwgfLClUXf4nUu5ARMPGRB/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=13218-14173&t=rt70KMZIlFKvKYGO-1)에서 발표 자료 및 디자인 등을 확인하실 수 잇습니다.
+- 문서 작성 후  [📚 wiki](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki)에도 업로드 합니다.
+- 😆 ZOOM & ZEP에서 온라인 협업을 진행합니다.
+- 아래는 바로가기 링크입니다!  🖱️클릭해서 확인해보세요~!
 
-- [Ground-rules](https://github.com/boostcampwm-2024/and04-project/wiki/Ground-rules)
+| [💗 팀 노션](https://elegant-girl-2f0.notion.site/And04-Notion-Home-12704a26712d800d90e5fcde1ff7784e?pvs=4) | [🎨 Figma 기획서 & 디자인](https://www.figma.com/design/PwgfLClUXf4nUu5ARMPGRB/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=13218-14173&t=rt70KMZIlFKvKYGO-1) | [🗨️ FigJam 자유로운 회의](https://www.figma.com/board/G9Rw38zQsetLlhQlcvrUEy/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=0-1&t=Ac1KBWrdU4qxs7vy-1) | [📚 wiki](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki) |
+| --- | --- | --- | --- |
+| [✅ 그라운드 룰](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Ground-rules) | [✅ 개발 컨벤션](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Development-convention) | [✅ Git 규칙](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Git-Usage-Rules) | [✅ 문서화 관련 안내](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/%EB%AC%B8%EC%84%9C%ED%99%94_%EA%B4%80%EB%A0%A8_%EC%95%88%EB%82%B4) |
 
-## ✅ 개발 규칙
+---
 
-- [Development convention](https://github.com/boostcampwm-2024/and04-project/wiki/Development-convention)
-  
-## ✅ Git 규칙
+## 🗓️ **주요 일정**
 
-- [Git Usage Rules](https://github.com/boostcampwm-2024/and04-project/wiki/Git-Usage-Rules)
+- 프로젝트 기간: 2024.10.28 ~ 2024.12.06
+- 주요 일정
 
-## 🎨 기획 및 디자인
+| 팀 킥오프 | 2024.10.22 ~ 2024.10.25 |
+| --- | --- |
+| 프로젝트 기획 및 UI/UX 디자인 | 2024.10.28 ~ 2024.11.01 |
+| 기술 조사 및 선정 & 1차 MVP 개발 | 2024.11.02 ~ 2024.11.15 |
+| 기술 조사 및 선정 & 2차 MVP 개발 | 2024.11.16 ~ 2024.11.29 |
+| 테스트 및 리팩토링 | 2024.11.30 ~ 2024.12.04 |
+| 최종 배포 및 발표 | 2024.12.05 ~ 2024.12.06 |
 
-- [Figma 기획서 & 디자인](https://www.figma.com/design/PwgfLClUXf4nUu5ARMPGRB/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=13218-14173&t=miejKFYWDiYU1HGz-1)
+---
 
-- [FigJam 자유로운 회의](https://www.figma.com/board/G9Rw38zQsetLlhQlcvrUEy/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=0-1&t=zJn9El7S1EWsIRjQ-1)
+## ✍️ 세부 개발 일정
 
-## 📚 문서 
+- 1차 MVP 목표: 비회원으로 네트워크 없이 주요 기능(쵤영, 도감 등록, 지도 확인)
+- 2차 MVP 목표: 로그인 도입하여 친구 기능과 동기화 기능 추가 및 AI 추가
 
-- 사이드 바 참고
+| Sprint | 일정 | 주요 내용 |
+| --- | --- | --- |
+| Sprint 1 | 2024.10.28 ~2024.11.01 | 개발 환경 세팅, 기술 조사 및 선정, UI/UX 설계, 사진 촬영, 권한, 라벨, 로그인 |
+| Sprint 2 | 2024.11.04 ~2024.11.08 | 도감 등록, Room DB, 권한 요청, 라벨 생성, 카메라, 1차 배포 |
+| Sprint 3 (1차 MVP 달성) | 2024.11.11 ~ 2024.11.15 | UI/UX 디자인 개선, 화면 대응, 지도, 마커, 로그인, Firebase Firestore, 2차 배포 |
+| Sprint 4 | 2024.11.16 ~ 2024.11.22 | 리사이징과 압축으로 사진 저장, DB 수정, 동기화 정책 수립, 친구 추가 로직, 클러스터링, 리컴포지션 최적화, 3차 배포 |
+| Sprint 5 (2차 MVP 달성) | 2024.11.23 ~ 2024.11.29 | 로그인 사용자 동기화, 친구 생물 지도 보기, 친구 기능, 친구 요청 FCM, AI 라벨링,  AI 유해성 검사, 4차 배포 |
+| Sprint 6 | 2024.11.30 ~ 2024.12.04 | 테스트 및 리팩토링 |
 
-## 🚀 배포
+## ✨ 기술 스택
 
-- (추후 업데이트)
+<img src="https://img.shields.io/badge/표시할이름-색상?style=for-the-badge&logo=기술스택아이콘&logoColor=white">
+<img src="https://img.shields.io/badge/표시할이름-색상?style=for-the-badge&logo=기술스택아이콘&logoColor=white">
+<img src="https://img.shields.io/badge/표시할이름-색상?style=for-the-badge&logo=기술스택아이콘&logoColor=white">
 
+| **Frontend** | Android Jetpack Compose, Kotlin, Room DB |
+| --- | --- |
+| **Backend** | Firebase Firestore (NoSQL), Firebase Storage, Authentication, Cloud Functions for Firebase(Node.js, JavaScript), Firebase Cloud Messaging <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"><img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">|
+| **Infra** | Naver Maps API, Coil, Hilt |
+| **AI** | Clova GreenEye, Google Gemini |
+| **Tooling** | Notion, ZEP, FigJam, Figma,   <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white"> |
+
+---
+
+## 📔 기술 선정 문서
+
+- 선정된 기술 표시 ✅
+
+| 문서명 | 키워드 | 문서명 | 키워드 |
+| --- | --- | --- | --- |
+|  | 내장 카메라 (Intent)✅, CameraX |  | Coil✅, Glide, 이미지 로딩 라이브러리, Kotlin 및 Compose 지원 |
+|  | Hilt✅, Koin, 의존성 주입 (DI), Service Locator |  | Google Play Services✅, LocationManager API |
+|  | Naver Maps API✅, Google Maps API, Compose와 View 시스템 혼용 도전 |  | MapView✅, MapFragment, 생명주기 관리, Compose와 View 시스템 통합 |
+
+## 📑 개발 문서
+
+| 개발 문서(트러블 슈팅 포함) | 독립적 트러블 슈팅 문서  | 학습 정리 자료 |
+| --- | --- | --- |
+| • Compose 관련 구현 과정
+• 최적화 및 개선 작업
+• Map 기능
+• Room DB
+• Firebase
+    ◦ Authentication
+    ◦ Data 구조
+    ◦ 친구 기능
+    ◦ 기타 Firebase 작업
+• AI
+• 기타 작업 | • Compose UI
+    ◦ UI 이슈
+    ◦ SVG 및 Vector 처리
+    ◦ Recomposition
+    ◦ 상태 관리
+• Firebase 및 데이터 관련
+    ◦ Room DB
+    ◦ Firebase
+• Maps API
+• 기타
+    ◦ 권한 및 리소스 관련
+    ◦ Dependency Injection (DI)
+    ◦ 비동기 처리 및 스케줄링
+    ◦ 네트워크 상태 관리 | • Compose
+• Room DB
+• Maps API
+• Firebase
+• Android
+• Coroutine |
+
+## ✨ 서비스 기능 소개
+
+- 📸 생물 촬영 : 카메라로 주변의 생물 촬영
+- 🖼️ 생물 도감 등록 : 라벨링하여 도감에 저장 및 도감 확인
+- 🗺️ 생물 지도 확인 : 생물 도감의 위치 별로 표시되는 지도 확인
+- 🤼 친구의 생물 지도 보기 : 로그인 하여 친구 추가한 친구들의 생물 지도 함께 보기
+
+## 💫 아키텍처
+
+- 발표 자료 제작 이후 UPDATE 예정
+
+## 🔎 세부 구현 내용
+
+- 발표 자료 제작 이후 UPDATE 예정
