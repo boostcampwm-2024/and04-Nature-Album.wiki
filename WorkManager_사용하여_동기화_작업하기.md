@@ -233,6 +233,39 @@ private fun getDurationTime(): Duration {
 
 ---
 
+## 동기화 방법
+
+![image](https://github.com/user-attachments/assets/258e8d1e-fad3-41d7-bcbb-e41bcb757005)
+
+
+### 공통 작업
+
+- 서버에서 라벨과 사진 정보 모두 가져오기
+- 로컬에서 라벨과 사진 정보를 조인하여 모두 가져오기
+- 두 개의 데이터를 Filter로 비교하여 필요한 데이터들을 추출
+- 비동기적으로 서버와 로컬에 각 데이터 저장
+
+### 서버에서 로컬 저장 방법
+
+1. 라벨 먼저 로컬에 저장, 저장하면서 반환 된 id 값을 Map에 저장 
+(key - label name, value - label id to fileName)
+2. 사진 정보 로컬에 저장
+3. 사진 정보의 fileName이 Map에 있다면 대표이미지로, 사진 저장 후 반환 된 id 값과 label id값을 Album Table에 저장
+
+### 현재 문제점
+
+- 서버와 로컬의 데이터를 모두 가져와 Filter로 비교하기 때문에 O(n^2)의 시간 복잡도가 소요 됨
+- 지금은 문제가 없지만 도감이 많아지면 걸리는 시간 소요가 기하급수적으로 늘어남
+
+### 아이디어
+
+- 현재 탐색을 any()/none()이 아닌 이진탐색으로 진행
+    - 이진 탐색으로 진행 시 시간복잡도는 O(NlogN)
+- Room DB에 서버 저장 유무에 대한 속성 추가
+    - 현재 전부 불러와 비교하는 방식이 아닌 서버에 저장이 안된 데이터만 불러 올 수 있음
+
+---
+
 ## 참고 자료
 안드로이드 공식 문서   
 [백그라운드 작업 개요](https://developer.android.com/develop/background-work/background-tasks?hl=ko)   
