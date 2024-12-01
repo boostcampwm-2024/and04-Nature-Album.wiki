@@ -1,13 +1,10 @@
-
 부스트캠프 웹・모바일 9기 멤버십 Android : And04_project wiki
+![image](https://github.com/user-attachments/assets/a3013c19-f3d7-4f84-a92b-12e5b6cfb406)
+
 
 # 🍀 Nature Album 🍀
 
 주변의 생물을 촬영하고 식별하여 나만의 생물 도감을 만들고, 생물 지도를 친구들과 공유할 수 있는 앱 서비스
-
-![image](https://github.com/user-attachments/assets/03f81540-b67a-4d50-bbec-d817c210ea61)
-![image](https://github.com/user-attachments/assets/a9a5897e-b7ef-4fee-8db4-fad65cbdcd85)
-
 
 ## ⭐ 프로젝트 소개
 
@@ -16,8 +13,8 @@
 - 비회원으로 네트워크 없이 어디서든 생물을 촬영해 나만의 생물 도감을 만들어보세요~!
 - 추가로 로그인을 하면 친구들의 생물 지도를 함께 볼 수 있답니다 😉 함께 즐겨보시는 것도 추천드립니다.
 
-## 🧑‍🤝‍🧑 전국구 팀 구성
 
+## 🧑‍🤝‍🧑 전국구 팀 구성
 
 | <img src="https://avatars.githubusercontent.com/u/113690378?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/87519273?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/95901395?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/113237390?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/108558921?v=4" width="140"> |
 | :--: | :--: | :--: | :--: | :--: |
@@ -37,38 +34,13 @@
 
 ---
 
-## 🗓️ **주요 일정**
+## ✨ 서비스 기능 소개
 
-- 프로젝트 기간: 2024.10.28 ~ 2024.12.06
-- 주요 일정
-
-| 팀 킥오프 | 2024.10.22 ~ 2024.10.25 |
-| --- | --- |
-| 프로젝트 기획 및 UI/UX 디자인 | 2024.10.28 ~ 2024.11.01 |
-| 기술 조사 및 선정 & 1차 MVP 개발 | 2024.11.02 ~ 2024.11.15 |
-| 기술 조사 및 선정 & 2차 MVP 개발 | 2024.11.16 ~ 2024.11.29 |
-| 테스트 및 리팩토링 | 2024.11.30 ~ 2024.12.04 |
-| 최종 배포 및 발표 | 2024.12.05 ~ 2024.12.06 |
-
----
-
-## ✍️ 세부 개발 일정
-
-- 1차 MVP 목표: 비회원으로 네트워크 없이 주요 기능(쵤영, 도감 등록, 지도 확인)
-- 2차 MVP 목표: 로그인 도입하여 친구 기능과 동기화 기능 추가 및 AI 추가
-
-| Sprint | 일정 | 주요 내용 |
-| --- | --- | --- |
-| Sprint 1 | 2024.10.28 ~2024.11.01 | 개발 환경 세팅, 기술 조사 및 선정, UI/UX 설계, 사진 촬영, 권한, 라벨, 로그인 |
-| Sprint 2 | 2024.11.04 ~2024.11.08 | 도감 등록, Room DB, 권한 요청, 라벨 생성, 카메라, 1차 배포 |
-| Sprint 3 (1차 MVP 달성) | 2024.11.11 ~ 2024.11.15 | UI/UX 디자인 개선, 화면 대응, 지도, 마커, 로그인, Firebase Firestore, 2차 배포 |
-| Sprint 4 | 2024.11.16 ~ 2024.11.22 | 리사이징과 압축으로 사진 저장, DB 수정, 동기화 정책 수립, 친구 추가 로직, 클러스터링, 리컴포지션 최적화, 3차 배포 |
-| Sprint 5 (2차 MVP 달성) | 2024.11.23 ~ 2024.11.29 | 로그인 사용자 동기화, 친구 생물 지도 보기, 친구 기능, 친구 요청 FCM, AI 라벨링,  AI 유해성 검사, 4차 배포 |
-| Sprint 6 | 2024.11.30 ~ 2024.12.04 | 테스트 및 리팩토링 |
-
+- 📸 생물 촬영 : 카메라로 주변의 생물 촬영
+- 🖼️ 생물 도감 등록 : 라벨링하여 도감에 저장 및 도감 확인
+- 🗺️ 생물 지도 확인 : 생물 도감의 위치 별로 표시되는 지도 확인
+- 🤼 친구의 생물 지도 보기 : 로그인 하여 친구 추가한 친구들의 생물 지도 함께 보기
 ## ✨ 기술 스택
-
-
 
 | *분야* | *기술 스택* |
 | --- | --- |
@@ -79,6 +51,8 @@
 | **Tooling** |  <img src="https://img.shields.io/badge/notion-FFFFFF?style=for-the-badge&logo=notion&logoColor=black"/> <img src="https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/> <img src="https://img.shields.io/badge/FigJam-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/> <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">  <img src="https://img.shields.io/badge/zoom-0B5CFF?style=for-the-badge&logo=zoom&logoColor=white"/>  <img src="https://img.shields.io/badge/ZEP-6758FF?style=for-the-badge&logo=ZEP&logoColor=white"/>|
 
 ---
+
+
 
 ## 📔 기술 선정 문서
 
@@ -158,12 +132,39 @@
 
 
 
-## ✨ 서비스 기능 소개
+---
 
-- 📸 생물 촬영 : 카메라로 주변의 생물 촬영
-- 🖼️ 생물 도감 등록 : 라벨링하여 도감에 저장 및 도감 확인
-- 🗺️ 생물 지도 확인 : 생물 도감의 위치 별로 표시되는 지도 확인
-- 🤼 친구의 생물 지도 보기 : 로그인 하여 친구 추가한 친구들의 생물 지도 함께 보기
+## 🗓️ **주요 일정**
+
+- 프로젝트 기간: 2024.10.28 ~ 2024.12.06
+- 주요 일정
+
+| 팀 킥오프 | 2024.10.22 ~ 2024.10.25 |
+| --- | --- |
+| 프로젝트 기획 및 UI/UX 디자인 | 2024.10.28 ~ 2024.11.01 |
+| 기술 조사 및 선정 & 1차 MVP 개발 | 2024.11.02 ~ 2024.11.15 |
+| 기술 조사 및 선정 & 2차 MVP 개발 | 2024.11.16 ~ 2024.11.29 |
+| 테스트 및 리팩토링 | 2024.11.30 ~ 2024.12.04 |
+| 최종 배포 및 발표 | 2024.12.05 ~ 2024.12.06 |
+
+---
+
+## ✍️ 세부 개발 일정
+
+- 1차 MVP 목표: 비회원으로 네트워크 없이 주요 기능(쵤영, 도감 등록, 지도 확인)
+- 2차 MVP 목표: 로그인 도입하여 친구 기능과 동기화 기능 추가 및 AI 추가
+
+| Sprint | 일정 | 주요 내용 |
+| --- | --- | --- |
+| Sprint 1 | 2024.10.28 ~2024.11.01 | 개발 환경 세팅, 기술 조사 및 선정, UI/UX 설계, 사진 촬영, 권한, 라벨, 로그인 |
+| Sprint 2 | 2024.11.04 ~2024.11.08 | 도감 등록, Room DB, 권한 요청, 라벨 생성, 카메라, 1차 배포 |
+| Sprint 3 (1차 MVP 달성) | 2024.11.11 ~ 2024.11.15 | UI/UX 디자인 개선, 화면 대응, 지도, 마커, 로그인, Firebase Firestore, 2차 배포 |
+| Sprint 4 | 2024.11.16 ~ 2024.11.22 | 리사이징과 압축으로 사진 저장, DB 수정, 동기화 정책 수립, 친구 추가 로직, 클러스터링, 리컴포지션 최적화, 3차 배포 |
+| Sprint 5 (2차 MVP 달성) | 2024.11.23 ~ 2024.11.29 | 로그인 사용자 동기화, 친구 생물 지도 보기, 친구 기능, 친구 요청 FCM, AI 라벨링,  AI 유해성 검사, 4차 배포 |
+| Sprint 6 | 2024.11.30 ~ 2024.12.04 | 테스트 및 리팩토링 |
+
+
+
 
 ## 💫 아키텍처
 
