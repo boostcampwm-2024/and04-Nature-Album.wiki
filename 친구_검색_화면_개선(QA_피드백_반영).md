@@ -30,7 +30,7 @@
 
 ☑️ 친구 요청이 없을 경우 "요청 없음" 안내 메시지 표시.
 
-
+☑️ 친구 없을 때 친구 아직 없음 문구 표시하기
 
 ## 🎥동작 영상
 
@@ -38,7 +38,9 @@
 https://github.com/user-attachments/assets/50c457e8-2662-4a70-bc59-17ee1d212da0
 
 
+☑️ 친구 없을 때 친구 아직 없음 문구 표시하기
 
+<img src="https://github.com/user-attachments/assets/d9f7e307-19fe-4cc0-846f-6e8085d0bedb" width="300"/>
 
 # 💡문제 해결 과정 기록
 
