@@ -1,4 +1,4 @@
-### [:house_with_garden: 우리의 위치](Home)
+### [:house_with_garden: 우리의 위키](Home)
 
 
 ---
