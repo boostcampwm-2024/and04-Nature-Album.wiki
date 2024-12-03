@@ -13,9 +13,13 @@
 - 😆 ZOOM & ZEP에서 온라인 협업을 진행합니다.
 - 아래는 바로가기 링크입니다!  🖱️클릭해서 확인해보세요~!
 
+<br>
+
 | [💗 팀 노션](https://elegant-girl-2f0.notion.site/And04-Notion-Home-12704a26712d800d90e5fcde1ff7784e?pvs=4) | [🎨 Figma 기획서 & 디자인](https://www.figma.com/design/PwgfLClUXf4nUu5ARMPGRB/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=13218-14173&t=rt70KMZIlFKvKYGO-1) | [🗨️ FigJam 자유로운 회의](https://www.figma.com/board/G9Rw38zQsetLlhQlcvrUEy/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=0-1&t=Ac1KBWrdU4qxs7vy-1) | [📚 wiki](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki) |
 | --- | --- | --- | --- |
 | [✅ 그라운드 룰](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Ground-rules) | [✅ 개발 컨벤션](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Development-convention) | [✅ Git 규칙](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Git-Usage-Rules) | [✅ 문서화 관련 안내](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/%EB%AC%B8%EC%84%9C%ED%99%94_%EA%B4%80%EB%A0%A8_%EC%95%88%EB%82%B4) |
+
+<br>
 
 ---
 
@@ -28,6 +32,8 @@
 | [📔 Camera 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Camera_%EA%B8%B0%EC%88%A0_%EC%84%A0%EC%A0%95) | 내장 카메라 (Intent)✅, CameraX | [📔 이미지 로딩 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80_%EB%A1%9C%EB%94%A9_%EA%B8%B0%EC%88%A0_%EC%84%A0%EC%A0%95) | Coil✅, Glide, 이미지 로딩 라이브러리, Kotlin 및 Compose 지원 |
 | [📔 DI 관리 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/DI_%EA%B4%80%EB%A6%AC_%EA%B8%B0%EC%88%A0_%EC%84%A0%EC%A0%95) | Hilt✅, Koin, 의존성 주입 (DI), Service Locator | [📔 Location 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/location_%EA%B8%B0%EC%88%A0%EC%84%A0%EC%A0%95) | Google Play Services✅, LocationManager API |
 | [📔 Maps API 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Maps_API_%EA%B8%B0%EC%88%A0%EC%84%A0%EC%A0%95) | Naver Maps API✅, Google Maps API, Compose와 View 시스템 혼용 도전 | [📔  Naver Maps API 적용을 위한 MapFragment와 MapView 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Naver_Maps_API_%EC%A0%81%EC%9A%A9%EC%9D%84_%EC%9C%84%ED%95%9C_MapFragment%EC%99%80_MapView_%EC%84%A0%ED%83%9D) | MapView✅, MapFragment, 생명주기 관리, Compose와 View 시스템 통합 |
+
+<br>
 
 ## 📑 개발 문서
 
@@ -95,7 +101,7 @@
   </tr>
 </table>
 
-
+<br>
 
 ---
 
@@ -103,9 +109,13 @@
 
 - 프로젝트 기간: 2024.10.28 ~ 2024.12.06
 
+<br>
+
 ## 🌟 MVP 목표
 - **1차 MVP 목표**: 비회원으로 네트워크 없이 주요 기능(촬영, 도감 등록, 지도 확인)
 - **2차 MVP 목표** : 로그인 도입하여 친구 기능과 동기화 기능 추가 및 AI 기능 구현
+
+<br>
 
 ## ✍️ 세부 개발 일정
 
@@ -168,7 +178,7 @@
   </tbody>
 </table>
 
-
+<br>
 
 ## 🧑‍🤝‍🧑 전국구 팀 구성
 
