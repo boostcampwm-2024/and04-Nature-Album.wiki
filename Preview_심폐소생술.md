@@ -11,21 +11,22 @@
 
 <br> 
 
-# 💡문제 해결 과정 기록
+# 💡더미 데이터를 받아 사용할 수 있는 하위 컴포저블 만들기!
 
 우선 ViewModel 사용으로 인해 Preview가 보이지 않는 문제를 해결하고자 했다.
 
 [Github Compose-Samples | Jetsnack | Cart.kt](https://github.com/android/compose-samples/blob/main/Jetsnack/app/src/main/java/com/example/jetsnack/ui/home/cart/Cart.kt)
 
-Compose-samples를 분석하였고, 여기서 정말 많은 아이디어를 얻었다.
-
-<br>
-
-사용한 방법은 해당 링크에 보이는 방법과 매우 똑같다.
-
-<br>
-
-예를 들어, SavePhotoScreen을 해결한다고 가정한다면, viewmodel을 생성하는 SavePhotoScreen과 실제 데이터만 받아서 UI를 그리는 SavePhotoScreen 총 2개를 만드는 것이다.
+compose-samples에서 사용한 방식을 분석하였고, 여기서 정말 많은 아이디어를 얻었다.
+ 
+사용한 방법을 간단하게 설명하면 다음과 같다.
+1. viewmodel 인스턴스를 생성한 뷰모델 컴포저블을 생성한다.
+2. 해당 뷰모델에서 필요한 상태와 값을 전달받는 하위 컴포저블을 생성한다.
+3. Preview에서는 2번 과정에서 생성한 컴포저블을 연결한다.
+ 
+아래는 프로젝트 진행 중 수정한 과정이다.
+ 
+현재 Preview가 작동하지 않는 SavePhotoScreen 을 해결하기 위하여 똑같은 이름을 가진 SavePhotoScreen 컴포저블을 만들었고 이 컴포저블에 필요한 값들을 전달하는 방식이다.
 
 ```kotlin
 @Composable
@@ -60,7 +61,38 @@ fun SavePhotoScreen(
 
 <br>
 
-즉, 똑같은 이름의 컴포저블을 2개 만들고 viewmodel와 상태들을 넘겨받는 하위 SavePhotoScreen을 구현하였고, 이 컴포저블을 Preview로 연결하여 이 문제를 해결했다.
+즉, 똑같은 이름의 컴포저블을 2개 만들었고 viewmodel와 상태들을 넘겨받는 하위 SavePhotoScreen을 구현해 이 컴포저블을 Preview로 연결하여 이 문제를 해결했다.
+ 
+더 간단한 코드의 예시이다.
+
+```kotlin
+@Composable
+fun A(viewModel: MainViewModel: viewModel()){
+    val value by myPageViewModel.value.collectAsStateWithLifecycle()
+
+    B(value, viewModel::postValue)
+}
+
+@Composable
+fun B(value: String, postValue: () -> Unit){
+    Button(onClick = postValue){
+        Text(text = value)
+    }
+}
+
+@Preview
+fun Preview(){
+    MaterialTheme{
+        B("dummy Data", { })
+    }
+}
+```
+
+최상의 컴포저블인 A에서 뷰모델 인스턴스를 생성한다. 이 A 컴포저블에서는 UI를 그리지 않고 상태와 필요한 값들을 그대로 B 컴포저블에 전달한다.
+ 
+B 컴포저블은 A 컴포저블에게 받은 상태와 값을 통해 UI를 그린다.
+ 
+그렇게되면 B 컴포저블 파라미터에 더미데이터를 넣어준다면 Preview가 정상적으로 작동하기 시작한다.
 
 <br>
 
@@ -103,7 +135,7 @@ fun SavePhotoScreen(
 
 <br>
 
-### 💡 즉, viewmodel 인스턴스는 상위 컴포저블에서 생성하고 필요한 값들은 파라미터로 넘겨주는 방식으로 구현해야하는 것이다.
+## 💡 즉, viewmodel 인스턴스는 상위 컴포저블에서 생성하고 필요한 값들은 파라미터로 넘겨주는 방식으로 구현해야하는 것이다.
 
 <br>
 
