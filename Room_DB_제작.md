@@ -1,3 +1,50 @@
+# ✅ Room DB 설계 회의
+
+1. 라벨 ⇒ data class ⇒ 테이블에 저장 
+    1. id
+    2. 라벨 배경색
+    3. 이름
+2. 앨범⇒ data class ⇒ 테이블에 저장 
+    1. id
+    2. 라벨 id
+    3. 사진 디테일 이미지 id
+3. 사진 디테일 ⇒ data class → 테이블에 저장
+    1. id
+    2. 라벨 id
+    3. bitmap 이미지
+    4. 위치
+    5. 설명
+    6. 촬영일시
+
+```sql
+SELECT
+FROM
+WHERE
+GROUP BY
+HAVING
+ORDER BY
+```
+
+<img src = "https://github.com/user-attachments/assets/5f76566e-081a-4ef7-b7f0-78bc22608da0" width = "65%">
+
+---
+
+### 💡 예리한 발견
+
+- 만약 다른 이미지로 대표이미지를 선택한다면 이전의 대표 이미지 필드의 값을 false로 바꾸기 위해 모든 도감 정보를 탐색해야하는 문제가 있었음
+- 대표이미지는 [앨범] 테이블 내에서 [사진 디테일] 테이블의 id값을 통해 관리한다면 탐색없이 효과적으로 가능
+
+---
+
+### Q. key값을 무엇으로 둘 것인가?
+
+- 0 ~N으로 두자
+- 촬영일시
+
+⇒ NoSQL 연결을 고려하고, 우선순위를 고려하여 복잡성을 줄이고 편의성을 높이자. 
+
+⇒ id를 key값으로 주자. 
+
 # ✅ Room DB 제작하기
 
 
@@ -18,7 +65,10 @@ data class Label(
 
 # 💡table 구성도
 
-![image](https://github.com/user-attachments/assets/d3a4402e-c605-43ec-8918-639b6af4521b)
+<img src ="https://github.com/user-attachments/assets/13ef7d59-2633-4c02-85b8-bf835aa31d50" width ="45%">
+
+
+<img src ="https://github.com/user-attachments/assets/d3a4402e-c605-43ec-8918-639b6af4521b" width = "75%">
 
 
 # 💡Room DB 사용 예상 시나리오 & 쿼리문
